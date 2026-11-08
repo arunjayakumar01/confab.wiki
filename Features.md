@@ -41,6 +41,16 @@ If a Meet can't be created, Confab falls back to in-app voice, which only reache
 - The next meeting and a countdown in the top bar
 - A notification ten minutes before each timed event
 
+## Google Drive
+
+- **Places**: My Drive, Shared with me, Shared drives, Starred, Recent and the bin.
+- **Folders**: open folders in place with a path you can click back through. Pin any folder to the side of the Drive view. Pins stay on this computer, per account.
+- **Search** by file name and content.
+- **Add**: make folders, upload with the New button or by dropping files on the view, or start a Google Doc, Sheet or Slides in the browser.
+- **Change**: rename, move to another folder or shared drive, star, move to the bin and restore from it.
+- **Open**: preview files in the app. Google Docs, Sheets and Slides preview as PDF. Download, copy the link, or open the file in Google Drive to share it.
+- **Permission**: the first time you open Drive, your browser asks once for Drive access. Your chat sign-in stays as it is.
+
 ## Notes and tasks
 
 ![Notes view](https://raw.githubusercontent.com/arunjayakumar01/confab/main/docs/assets/notes.png)
