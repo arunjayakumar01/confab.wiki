@@ -21,7 +21,7 @@ flowchart LR
 | `apps/desktop/src` | React 19, TypeScript | The interface |
 | `services/relay` | Rust | WebSocket relay, event delivery and Workspace Events subscriptions |
 | `services/google-twin` | Rust | Local stand-in for Google's sign-in, Chat and related APIs |
-| `crates/prism-proto` | Rust | Types shared by all of the above |
+| `crates/confab-proto` | Rust | Types shared by all of the above |
 
 ## How a message arrives
 
@@ -41,10 +41,6 @@ The interface talks to a small bridge with interchangeable implementations:
 | Desktop | The Tauri app, where the Rust core holds tokens and calls Google |
 | Browser | Development in a browser, going straight to the twin and relay |
 | Mock | Sample data in memory, with no services at all |
-
-## Why some names say Prism
-
-Confab was first called Prism. The bundle ID `co.prism.desktop`, keychain entries, the Drive file `prism-notes.json`, `PRISM_*` variables and crate names keep that name, because changing them would sign everyone out and orphan their notes.
 
 ## Full reference
 
